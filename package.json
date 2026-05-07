@@ -1,0 +1,18 @@
+{
+  "name": "vpn-and-proxy-testing",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "collect": "node src/collect.js",
+    "collect:cdp": "node src/collect-cdp.js",
+    "collect:baseline": "node src/collect.js --config configs/baseline.local.json",
+    "init:baseline": "node src/init-baseline-config.js",
+    "launch-debug-chrome": "node src/launch-debug-chrome.js",
+    "warm-profile": "node src/warm-profile.js",
+    "warm:norton": "node src/warm-profile.js --config configs/norton-vpn.local.json --out-dir output/norton-vpn-warmed"
+  },
+  "dependencies": {
+    "playwright": "^1.52.0"
+  }
+}

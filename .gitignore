@@ -1,0 +1,5 @@
+node_modules/
+output/
+configs/*.local.json
+.DS_Store
+*.pdf

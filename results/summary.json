@@ -1,0 +1,223 @@
+{
+  "norton-vpn-us-161-178-140-51-100-samples": {
+    "label": "Norton VPN, United States, observed IP 161.178.140.51",
+    "rows": 100,
+    "with_sentinel": 100,
+    "missing_sentinel": 0,
+    "http_statuses": [
+      200
+    ],
+    "session_modes": [
+      "manual_cdp"
+    ],
+    "egress_ips": [
+      "161.178.140.51"
+    ],
+    "observed_orgs": [
+      "AS16509 Amazon.com, Inc."
+    ],
+    "challenge_note_rows": 2,
+    "browser_req_ms": {
+      "count": 100,
+      "min": 218.2,
+      "p50": 267.9,
+      "p90": 470.5,
+      "p95": 914.7,
+      "max": 1799.3,
+      "avg": 351.438
+    },
+    "cf_edge_ms": {
+      "count": 100,
+      "min": 7,
+      "p50": 47,
+      "p90": 52,
+      "p95": 53,
+      "max": 69,
+      "avg": 46.04
+    },
+    "cf_origin_ttfb_ms": {
+      "count": 100,
+      "min": 37,
+      "p50": 56,
+      "p90": 151,
+      "p95": 354,
+      "max": 658,
+      "avg": 88.83
+    },
+    "client_cf_rtt_ms": {
+      "count": 100,
+      "min": 0,
+      "p50": 0,
+      "p90": 0,
+      "p95": 0,
+      "max": 0,
+      "avg": 0
+    }
+  },
+  "direct-baseline-vpn-off-mixed-70-19-71-154-100-samples": {
+    "label": "Direct baseline, VPN off, mixed incognito/persistent, observed IP 70.19.71.154",
+    "rows": 100,
+    "with_sentinel": 100,
+    "missing_sentinel": 0,
+    "http_statuses": [
+      200
+    ],
+    "session_modes": [
+      "manual_cdp_incognito",
+      "manual_cdp_persistent"
+    ],
+    "egress_ips": [
+      "70.19.71.154"
+    ],
+    "observed_orgs": [
+      "AS701 Verizon Business"
+    ],
+    "challenge_note_rows": 52,
+    "browser_req_ms": {
+      "count": 100,
+      "min": 234,
+      "p50": 333,
+      "p90": 523.2,
+      "p95": 620.9,
+      "max": 2295.4,
+      "avg": 383.803
+    },
+    "cf_edge_ms": {
+      "count": 100,
+      "min": 9,
+      "p50": 74,
+      "p90": 81,
+      "p95": 82,
+      "max": 180,
+      "avg": 71.67
+    },
+    "cf_origin_ttfb_ms": {
+      "count": 100,
+      "min": 36,
+      "p50": 53,
+      "p90": 386,
+      "p95": 409,
+      "max": 1440,
+      "avg": 131.57
+    },
+    "client_cf_rtt_ms": {
+      "count": 100,
+      "min": 0,
+      "p50": 0,
+      "p90": 0,
+      "p95": 0,
+      "max": 0,
+      "avg": 0
+    },
+    "by_session_mode": {
+      "manual_cdp_incognito": {
+        "rows": 50,
+        "with_sentinel": 50,
+        "missing_sentinel": 0,
+        "http_statuses": [
+          200
+        ],
+        "session_modes": [
+          "manual_cdp_incognito"
+        ],
+        "egress_ips": [
+          "70.19.71.154"
+        ],
+        "observed_orgs": [
+          "AS701 Verizon Business"
+        ],
+        "challenge_note_rows": 50,
+        "browser_req_ms": {
+          "count": 50,
+          "min": 247.7,
+          "p50": 361.6,
+          "p90": 523.9,
+          "p95": 620.9,
+          "max": 2295.4,
+          "avg": 415.936
+        },
+        "cf_edge_ms": {
+          "count": 50,
+          "min": 9,
+          "p50": 73,
+          "p90": 82,
+          "p95": 93,
+          "max": 180,
+          "avg": 74.7
+        },
+        "cf_origin_ttfb_ms": {
+          "count": 50,
+          "min": 36,
+          "p50": 52,
+          "p90": 92,
+          "p95": 386,
+          "max": 1081,
+          "avg": 94.26
+        },
+        "client_cf_rtt_ms": {
+          "count": 50,
+          "min": 0,
+          "p50": 0,
+          "p90": 0,
+          "p95": 0,
+          "max": 0,
+          "avg": 0
+        }
+      },
+      "manual_cdp_persistent": {
+        "rows": 50,
+        "with_sentinel": 50,
+        "missing_sentinel": 0,
+        "http_statuses": [
+          200
+        ],
+        "session_modes": [
+          "manual_cdp_persistent"
+        ],
+        "egress_ips": [
+          "70.19.71.154"
+        ],
+        "observed_orgs": [
+          "AS701 Verizon Business"
+        ],
+        "challenge_note_rows": 2,
+        "browser_req_ms": {
+          "count": 50,
+          "min": 234,
+          "p50": 290.2,
+          "p90": 403.4,
+          "p95": 706.7,
+          "max": 1509,
+          "avg": 351.67
+        },
+        "cf_edge_ms": {
+          "count": 50,
+          "min": 9,
+          "p50": 75,
+          "p90": 81,
+          "p95": 82,
+          "max": 98,
+          "avg": 68.64
+        },
+        "cf_origin_ttfb_ms": {
+          "count": 50,
+          "min": 37,
+          "p50": 56,
+          "p90": 397,
+          "p95": 949,
+          "max": 1440,
+          "avg": 168.88
+        },
+        "client_cf_rtt_ms": {
+          "count": 50,
+          "min": 0,
+          "p50": 0,
+          "p90": 0,
+          "p95": 0,
+          "max": 0,
+          "avg": 0
+        }
+      }
+    }
+  }
+}

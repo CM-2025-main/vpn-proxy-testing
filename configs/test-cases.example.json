@@ -1,0 +1,61 @@
+{
+  "defaults": {
+    "samples": 100,
+    "headless": false,
+    "timeout_ms": 45000,
+    "post_load_wait_ms": 15000,
+    "session_mode": "mixed",
+    "browser_executable_path": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+    "ipinfo_token_env": "IPINFO_TOKEN"
+  },
+  "test_cases": [
+    {
+      "id": "baseline-us-east",
+      "enabled": true,
+      "test_category": "baseline",
+      "provider": "none",
+      "product_or_plan": "none",
+      "protocol": "none",
+      "claimed_country": "US",
+      "claimed_region": "",
+      "claimed_city": "",
+      "route_type": "direct",
+      "samples": 100,
+      "session_mode": "mixed"
+    },
+    {
+      "id": "example-http-residential-us",
+      "enabled": false,
+      "test_category": "http_proxy",
+      "provider": "Example Provider",
+      "product_or_plan": "residential rotating",
+      "protocol": "HTTP proxy",
+      "claimed_country": "US",
+      "claimed_region": "New York",
+      "claimed_city": "New York",
+      "route_type": "residential, rotating",
+      "proxy": {
+        "server": "http://proxy.example.com:8000",
+        "username_env": "EXAMPLE_PROXY_USERNAME",
+        "password_env": "EXAMPLE_PROXY_PASSWORD"
+      }
+    },
+    {
+      "id": "example-socks5-datacenter-gb",
+      "enabled": false,
+      "test_category": "socks_proxy",
+      "provider": "Example Provider",
+      "product_or_plan": "datacenter static",
+      "protocol": "SOCKS5",
+      "claimed_country": "GB",
+      "claimed_region": "England",
+      "claimed_city": "London",
+      "route_type": "datacenter",
+      "proxy": {
+        "server": "socks5://proxy.example.com:1080",
+        "username_env": "EXAMPLE_PROXY_USERNAME",
+        "password_env": "EXAMPLE_PROXY_PASSWORD"
+      }
+    }
+  ]
+}
